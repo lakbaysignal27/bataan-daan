@@ -1,0 +1,14 @@
+{
+  "stations": [
+    {"id":"dinalupihan","name":"Dinalupihan","latitude":14.87827,"longitude":120.45221},
+    {"id":"orani","name":"Orani","latitude":14.80060,"longitude":120.53710},
+    {"id":"balanga","name":"Balanga City","latitude":14.67611,"longitude":120.53611},
+    {"id":"bagac","name":"Bagac","latitude":14.59620,"longitude":120.39280},
+    {"id":"mariveles","name":"Mariveles","latitude":14.43385,"longitude":120.48569}
+  ],
+  "routes": [
+    {"id":"roman-north","name":"Roman Expressway · Dinalupihan to Orani","points":["dinalupihan","orani"],"map":"https://www.google.com/maps/dir/?api=1&origin=Dinalupihan%2C+Bataan&destination=Orani%2C+Bataan"},
+    {"id":"roman-central","name":"Roman Expressway · Orani to Balanga City","points":["orani","balanga"],"map":"https://www.google.com/maps/dir/?api=1&origin=Orani%2C+Bataan&destination=Balanga+City%2C+Bataan"},
+    {"id":"bagac-mariveles","name":"Bagac–Mariveles Road","points":["bagac","mariveles"],"map":"https://www.google.com/maps/dir/?api=1&origin=Bagac%2C+Bataan&destination=Mariveles%2C+Bataan"}
+  ]
+}
