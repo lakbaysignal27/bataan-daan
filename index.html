@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="description" content="Bataan road advisory links and model rain forecasts for the Roman Expressway and Bagac–Mariveles Road.">
+  <title>Bataan Daan — Road and Rain Check</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <div>
+        <h1>Bataan Daan</h1>
+        <p class="subtitle" id="subtitle">Road advisories and rain forecasts for Bataan</p>
+        <p class="clock-row"><time id="clock">—</time><span class="live" id="live"><i></i><span>CHECKING</span></span></p>
+        <p class="updated"><span id="updated-label">Last data check</span> <time id="updated-time">—</time></p>
+      </div>
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">Light</button>
+        <div class="language" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="tl" aria-pressed="false">TL</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="road-warning" aria-labelledby="road-status-heading">
+        <div class="section-heading"><h2 id="road-status-heading">Road status</h2><button type="button" class="text-button" id="refresh">Refresh</button></div>
+        <div class="status status-alert" id="road-status" role="status" aria-live="polite">No live DPWH or MBDA road passability feed is connected. Check official channels before leaving.</div>
+        <p class="note" id="road-limit">A missing closure report does not mean the road is clear. Road closures and passability are not automatically monitored by this tracker.</p>
+      </section>
+
+      <section aria-labelledby="routes-heading">
+        <h2 id="routes-heading">Road and rain check</h2>
+        <p class="note" id="route-note">Rain numbers are Open-Meteo model forecasts near route endpoints, not observed rain or road conditions.</p>
+        <div id="route-list" class="route-list" aria-live="polite"></div>
+      </section>
+
+      <section aria-labelledby="advisory-heading">
+        <h2 id="advisory-heading">PAGASA advisories</h2>
+        <div id="alert-status" class="status status-unknown" role="status" aria-live="polite">Checking Abiso Bataan.</div>
+        <div id="alert-list"></div>
+        <p class="note" id="alert-note">Check the original PAGASA notice and local instructions. An advisory is not a road closure report.</p>
+        <p class="weather-link"><a href="https://lakbaysignal27.github.io/abiso-bataan/">Open Abiso Bataan →</a></p>
+      </section>
+
+      <section aria-labelledby="sources-heading">
+        <h2 id="sources-heading">Official road sources</h2>
+        <ul class="sources">
+          <li><a href="https://bataan.gov.ph/departments/metro-bataan-development-office/" target="_blank" rel="noopener noreferrer">Metro Bataan Development Office</a><span id="mbda-copy">Provincial traffic management office and transport information</span></li>
+          <li><a href="https://bataan.gov.ph/services/development-authority/stranded-vehicle-assistance/" target="_blank" rel="noopener noreferrer">Stranded vehicle assistance</a><span id="assistance-copy">MBDA service page · (047) 613-8888</span></li>
+          <li><a href="https://www.youtube.com/@DPWHBataan1stDEO" target="_blank" rel="noopener noreferrer">DPWH Bataan 1st DEO</a><span id="dpwh1-copy">Official district channel</span></li>
+          <li><a href="https://www.youtube.com/@dpwhbataan2ndDEO" target="_blank" rel="noopener noreferrer">DPWH Bataan 2nd DEO</a><span id="dpwh2-copy">Official district channel</span></li>
+          <li><a href="https://api.open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a><span id="weather-copy">Free model forecast data, no API key required</span></li>
+        </ul>
+        <p class="note" id="source-note">These agency pages are links, not automatically monitored feeds. Confirm road conditions with the responsible office.</p>
+        <p class="call-row"><a class="call-link" href="tel:+63476138888">Call MBDA: (047) 613-8888</a></p>
+      </section>
+
+      <section aria-labelledby="report-heading">
+        <h2 id="report-heading">Report a road issue</h2>
+        <p id="report-copy">Send the route, direction, location, time, and source link for review. Public reports are not shown until checked. Do not include personal information.</p>
+        <p class="weather-link"><button type="button" id="report">Open a report</button></p>
+        <p class="note" id="emergency-copy">For immediate help, contact MBDA or local emergency services. This site is not an emergency service.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-links"><a id="repo-link" href="https://github.com/lakbaysignal27/bataan-daan" target="_blank" rel="noopener noreferrer">GitHub repository</a><a href="https://bataan.gov.ph/departments/metro-bataan-development-office/" target="_blank" rel="noopener noreferrer">MBDA</a><a href="https://lakbaysignal27.github.io/panahon-bataan/">Panahon Bataan</a></div>
+      <p id="credit">Independent community project • Built for Bataan • Open source</p>
+      <p id="independent">Not an official road status service. Follow DPWH, MBDA, PDRRMO, and LGU instructions.</p>
+    </footer>
+  </div>
+  <script src="data/site-config.js"></script>
+  <script src="data/snapshot.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
